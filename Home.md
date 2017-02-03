@@ -16,6 +16,7 @@ Client, Server 모두 구현을 목표로 한다.
  * Alert Box
  * Push
  * Device Info
+
 ## Auth
  * Fasebook
  * Google+
@@ -23,14 +24,19 @@ Client, Server 모두 구현을 목표로 한다.
  * Google Play
  * LINE
  * ETC
+
 ## AD
  * UnityAD
  * iAD
  * Google ADs
+
 ## Analytics
  * Crash분석 
+
 ## Loggging
+
 ## SceneManaging
+
 ## AssetBundle
 
 # Task

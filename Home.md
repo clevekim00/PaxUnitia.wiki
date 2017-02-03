@@ -46,10 +46,13 @@ https://trello.com/b/5sbVWOd0/paxunitia
 
 ## Dev Rule
 ### Commit Message 작성 규칙
- * client/server를 구분하는 prefix를 단다.
- client : [client]
- server : [server]
+ * client/server를 구분하는 prefix 사용
+ * * client : [client]
+ * * server : [server]
  * 제목을 붙인다
  * 다음줄에 상세 내역을 적으면 '-'를 앞에 붙인다.
+ * ex) ``[client] UniRX``
+``- Add``
+
 
 

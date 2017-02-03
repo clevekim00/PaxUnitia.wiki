@@ -39,6 +39,8 @@ Client, Server 모두 구현을 목표로 한다.
 
 ### AssetBundle
 
+### Security
+
 ## Task
 https://trello.com/b/5sbVWOd0/paxunitia
 

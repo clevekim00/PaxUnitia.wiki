@@ -15,25 +15,26 @@ Client, Server 모두 구현을 목표로 한다.
  * WebView
  * Alert Box
  * Push
- Device Info
+ * Device Info
 ## Auth
- Fasebook
- Google+
- GameCenter
- Google Play
- LINE
- ETC
+ * Fasebook
+ * Google+
+ * GameCenter
+ * Google Play
+ * LINE
+ * ETC
 ## AD
- UnityAD
- iAD
- Google ADs
+ * UnityAD
+ * iAD
+ * Google ADs
 ## Analytics
- Crash분석 
+ * Crash분석 
 ## Loggging
 ## SceneManaging
 ## AssetBundle
 
-Task : https://trello.com/b/5sbVWOd0/paxunitia
+# Task
+https://trello.com/b/5sbVWOd0/paxunitia
 
 
 

@@ -4,20 +4,20 @@ Welcome to the PaxUnitia wiki!
 Unity로 Game을 개발할때 필요한 Base platform을 개발한다.
 Client, Server 모두 구현을 목표로 한다.
 
-# Support Platform
+## Support Platform
 * Unity 5.5 or Higher
 * iOS 7 or Higher
 * android 4.2 or Higher
 * node.js
 
-# 기능
-## Mobile OS Native
+## 기능
+### Mobile OS Native
  * WebView
  * Alert Box
  * Push
  * Device Info
 
-## Auth
+### Auth
  * Fasebook
  * Google+
  * GameCenter
@@ -25,22 +25,29 @@ Client, Server 모두 구현을 목표로 한다.
  * LINE
  * ETC
 
-## AD
+### AD
  * UnityAD
  * iAD
  * Google ADs
 
-## Analytics
+### Analytics
  * Crash분석 
 
-## Loggging
+### Loggging
 
-## SceneManaging
+### SceneManaging
 
-## AssetBundle
+### AssetBundle
 
-# Task
+## Task
 https://trello.com/b/5sbVWOd0/paxunitia
 
+## Dev Rule
+### Commit Message 작성 규칙
+ * client/server를 구분하는 prefix를 단다.
+ ** client : [client]
+ ** server : [server]
+ * 제목을 붙인다
+ * 다음줄에 상세 내역을 적으면 '-'를 앞에 붙인다.
 
 
